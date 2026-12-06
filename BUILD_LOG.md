@@ -41,7 +41,14 @@ The sentence:
   no randomness. Two runs produce byte-identical output.
 - Sentence check: exactly one `.` in the file, at the end of the line;
   158 characters, within the 1–280 gate.
-- Kit local checks run from the fresh kit for this slug (see below).
+- Kit local checks (`node cli/makefun.mjs check`, fresh kit for this slug,
+  commit 7d155727fc5bae1d352f90c1066d2b040bb64598): 4 passed —
+  competition_open, snapshot (5 files, 6,311 bytes), license_osi (MIT),
+  entrypoint (main.py → python3.13). `transcripts_present` fails only
+  because no transcript bundle exists yet — bundling is done by the
+  top-level run after this build; every other transcript check is skipped
+  until the bundle is attached. Repo-public / owner / created-after-open /
+  commit-in-repo are checked by the site at submission.
 
 ## Files
 
